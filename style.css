@@ -1,0 +1,21 @@
+#main-title {
+    color: blue;
+}
+
+body{
+    text-align: center;
+    background-color: antiquewhite;
+}
+
+img{
+    text-align: center;
+    width: 150px;
+    height: auto;
+    border-radius: 50%;
+    display: block;
+    margin: 10px auto;
+}
+ul{
+    list-style: none;
+    padding: 0;
+}
